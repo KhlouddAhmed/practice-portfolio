@@ -1,0 +1,727 @@
+/* ========== RESET & VARIABLES ========== */
+:root {
+    --yellow: #FFB400;
+    --yellow-2: rgba(255, 180, 0, 0.95);
+    --black: #2B2B2B;
+    --paragraph: #767676;
+    --bg: #F0F0F6;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--black);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1010px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.yellow-text {
+    color: var(--yellow);
+}
+
+
+/* =====================================================
+   DESKTOP  (min-width: 1024px)  -> base styles
+   ===================================================== */
+
+/* ========== HERO ========== */
+.hero {
+    background: var(--white);
+    overflow: hidden;
+}
+
+.hero-inner {
+    position: relative;
+    width: 100%;
+    max-width: 1210px;
+    height: 467px;
+    margin: 0 auto;
+}
+
+.hero-text {
+    position: absolute;
+    left: 75px;
+    top: 93px;
+    width: 50%;
+    max-width: 624px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 123.6%;
+    color: var(--black);
+}
+
+.hero-text p {
+    max-width: 529px;
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--paragraph);
+    text-transform: capitalize;
+}
+
+.btn-hire {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 154px;
+    height: 51px;
+    margin-top: 25px;
+    background: var(--yellow);
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--black);
+}
+
+.hero-img {
+    position: absolute;
+    right: 72px;
+    top: 8px;
+    width: 406px;
+    height: 459px;
+    object-fit: cover;
+}
+
+/* decorative shapes */
+.shape {
+    position: absolute;
+    width: 20px;
+    height: 16px;
+}
+
+.circle {
+    border-radius: 50%;
+}
+
+.green {
+    border: 2px solid rgba(5, 255, 0, 0.8);
+}
+
+.yellow {
+    border: 2px solid rgba(255, 180, 0, 0.8);
+}
+
+.blue {
+    border: 2px solid rgba(0, 71, 255, 0.8);
+}
+
+.square {
+    width: 19px;
+    height: 17px;
+    transform: matrix(0.93, 0.36, -0.52, 0.85, 0, 0);
+}
+
+.s1 {
+    left: 53.6%;
+    top: 11%;
+}
+
+.s2 {
+    left: 9.1%;
+    top: 90%;
+}
+
+.s3 {
+    left: 57.5%;
+    top: 81%;
+}
+
+.s4 {
+    left: 4.1%;
+    top: 6%;
+}
+
+.s5 {
+    left: 92.3%;
+    top: 15%;
+}
+
+.s6 {
+    left: 38.5%;
+    top: 71%;
+}
+
+/* triangle made with borders */
+.triangle {
+    left: 95%;
+    top: 91%;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 16px solid rgba(255, 46, 0, 0.8);
+}
+
+/* ========== SECTION HEADINGS ========== */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 123.6%;
+    text-transform: capitalize;
+    color: var(--black);
+}
+
+.section-desc {
+    width: 100%;
+    max-width: 438px;
+    margin: 25px auto 50px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color: var(--paragraph);
+}
+
+/* ========== SERVICES ========== */
+.services {
+    padding-top: 69px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    height: 225px;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.service-card img {
+    height: 70px;
+    width: auto;
+    margin-bottom: 25px;
+}
+
+.service-card h4 {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    text-transform: capitalize;
+    color: var(--black);
+}
+
+.service-card p {
+    margin-top: 15px;
+    font-size: 15px;
+    line-height: 24px;
+    text-transform: capitalize;
+    color: var(--paragraph);
+}
+
+/* advertising card */
+.service-card.advertising {
+    padding: 0 25px;
+}
+
+.service-card.advertising p {
+    margin-top: 22px;
+}
+
+.order-link {
+    margin-top: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--yellow);
+}
+
+.order-link i {
+    margin-left: 4px;
+}
+
+/* ========== PORTFOLIO ========== */
+.portfolio {
+    padding-top: 83px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.portfolio-item {
+    position: relative;
+    aspect-ratio: 310 / 300;
+    overflow: hidden;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* hidden by default, shows on hover */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--yellow-2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.overlay i {
+    font-size: 40px;
+    color: var(--black);
+}
+
+.portfolio-item:hover .overlay {
+    opacity: 1;
+}
+
+/* ========== CONTACT ========== */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 80px;
+}
+
+.contact-title {
+    height: 40px;
+    margin-bottom: 50px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 123.6%;
+    text-transform: capitalize;
+    color: var(--black);
+}
+
+.contact-form-col {
+    width: 58.8%;
+}
+
+.contact-info-col {
+    width: 38.1%;
+}
+
+/* form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    background: var(--white);
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 123.6%;
+    text-transform: capitalize;
+    color: var(--paragraph);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 25px;
+    padding: 0 15px;
+    border: none;
+    outline: none;
+    background: var(--bg);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: var(--black);
+}
+
+.contact-form input {
+    height: 50px;
+}
+
+.contact-form textarea {
+    height: 210px;
+    padding: 15px;
+    resize: none;
+}
+
+.btn-send {
+    width: 159px;
+    height: 35px;
+    border: none;
+    background: var(--yellow);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--black);
+    cursor: pointer;
+}
+
+/* info cards */
+.info-card {
+    position: relative;
+    height: 210px;
+    margin-bottom: 20px;
+    padding: 96px 25px 0;
+    background: var(--white);
+}
+
+.info-card:last-child {
+    margin-bottom: 0;
+}
+
+.info-icon {
+    position: absolute;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--yellow);
+    font-size: 16px;
+    color: var(--black);
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.info-row:last-child {
+    margin-bottom: 0;
+}
+
+.info-row .label {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--paragraph);
+}
+
+.info-row .value {
+    font-size: 15px;
+    text-transform: capitalize;
+    color: var(--paragraph);
+}
+
+/* ========== LOGOS ========== */
+.logos {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 36px;
+    padding-bottom: 70px;
+}
+
+.logos img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+}
+
+footer p {
+    font-size: 15px;
+    text-transform: capitalize;
+    color: var(--black);
+}
+
+footer i {
+    margin-right: 6px;
+}
+
+
+/* =====================================================
+   SMALL DESKTOP / LARGE TABLET  (max-width: 1200px)
+   ===================================================== */
+@media screen and (max-width: 1200px) {
+    .hero-text {
+        left: 40px;
+    }
+
+    .hero-img {
+        right: 40px;
+        width: 380px;
+        height: 430px;
+    }
+}
+
+
+/* =====================================================
+   TABLET  (min-width: 768px) and (max-width: 1023px)
+   ===================================================== */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .container {
+        padding: 0 40px;
+    }
+
+    .hero-inner {
+        height: 340px;
+    }
+
+    .hero-text {
+        left: 40px;
+        top: 70px;
+        width: 52%;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-text p {
+        margin-top: 14px;
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .btn-hire {
+        margin-top: 18px;
+        width: 140px;
+        height: 46px;
+        font-size: 15px;
+    }
+
+    .hero-img {
+        right: 0;
+        top: 0;
+        width: 300px;
+        height: 340px;
+    }
+
+    .services {
+        padding-top: 55px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio {
+        padding-top: 70px;
+    }
+
+    .overlay i {
+        font-size: 32px;
+    }
+
+    .contact {
+        flex-direction: column;
+        padding-top: 60px;
+    }
+
+    .contact-form-col,
+    .contact-info-col {
+        width: 100%;
+    }
+
+    .contact-info-col {
+        margin-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .contact-info-col .contact-title {
+        grid-column: 1 / -1;
+        margin-bottom: 10px;
+    }
+
+    .info-card {
+        margin-bottom: 0;
+    }
+
+    .logos {
+        padding-top: 50px;
+        padding-bottom: 60px;
+    }
+
+    .logos img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE  (max-width: 767px)
+   ===================================================== */
+@media screen and (max-width: 767px) {
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero-inner {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0 20px 40px;
+    }
+
+    .hero-img {
+        position: static;
+        order: -1;
+        width: 200px;
+        height: auto;
+        max-width: 60%;
+    }
+
+    .hero-text {
+        position: static;
+        width: 100%;
+        max-width: none;
+        margin-top: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .hero-text p {
+        max-width: none;
+        margin-top: 14px;
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .btn-hire {
+        display: flex;
+        margin: 25px auto 0;
+        width: 150px;
+        height: 46px;
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .section-desc {
+        margin: 18px auto 30px;
+        font-size: 14px;
+    }
+
+    .services {
+        padding-top: 45px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio {
+        padding-top: 50px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .overlay i {
+        font-size: 28px;
+    }
+
+    .contact {
+        flex-direction: column;
+        padding-top: 50px;
+    }
+
+    .contact-form-col,
+    .contact-info-col {
+        width: 100%;
+    }
+
+    .contact-info-col {
+        margin-top: 40px;
+    }
+
+    .contact-title {
+        font-size: 26px;
+        height: auto;
+        margin-bottom: 25px;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+
+    .contact-form label {
+        font-size: 15px;
+    }
+
+    .btn-send {
+        width: 100%;
+    }
+
+    .info-row .label {
+        font-size: 16px;
+    }
+
+    .info-row .value {
+        font-size: 14px;
+    }
+
+    .logos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        gap: 30px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .logos img {
+        width: 130px;
+        height: 130px;
+    }
+}
